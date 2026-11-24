@@ -77,7 +77,7 @@
 
 ## 采购
 
-从已审核的 PR 走到可以下的 PO。寻源和询价步骤见 [寻源](../playbooks/sourcing.md)、[询价](../playbooks/rfq.md)。看图抓成本项、按图拆价见 [采购看图与估价](../playbooks/drawing-quote.md)。
+从已审核的 PR 走到可以下的 PO。寻源和询价步骤见 [寻源](../playbooks/sourcing.md)、[询价](../playbooks/rfq.md)。看图抓成本项、按图拆价见 [采购看图与估价](../playbooks/drawing-quote.md)；应有成本模型见 [采购成本模型](./cost-model.md)。
 
 日常做这些：
 

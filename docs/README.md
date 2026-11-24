@@ -8,6 +8,7 @@
 | [process-engineering.md](./process-engineering.md) | 工艺工程：DFM/DFA/DFT、DFMEA、EVT–MP、试产与量产切换 |
 | [make-vs-buy.md](./make-vs-buy.md) | 自制 vs 外购、打样规则；商务 PMF 与备料节奏 |
 | [cost-leadtime.md](./cost-leadtime.md) | 成本拆分、VAVE、交期、滚动库存、DDP |
+| [cost-model.md](./cost-model.md) | 采购成本模型（should-cost）怎么建、怎么用 |
 | [quality.md](./quality.md) | Pass / Conditional / Fail · L1–L3 |
 | [risk.md](./risk.md) | 独家料、跳票、危货 |
 | [raci.md](./raci.md) | 跨部门谁拍板、空缺谁代签 |

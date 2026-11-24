@@ -158,6 +158,7 @@ NAV = [
         ("职位", "/docs/roles.html"),
         ("质量", "/docs/quality.html"),
         ("成本与交期", "/docs/cost-leadtime.html"),
+        ("成本模型", "/docs/cost-model.html"),
         ("风险", "/docs/risk.html"),
         ("入库纪律", "/docs/security.html"),
     ]),

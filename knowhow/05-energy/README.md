@@ -8,3 +8,4 @@
 |---|---|---|
 | 电芯 | 能量与倍率的源头；圆柱常见 18650 / 21700 | [cell.md](./cell.md) |
 | PACK / BMS | 成组、保护、对外接口 | [pack.md](./pack.md) |
+| 运输 | UN38.3 测试、UN3480 / UN3481 分类与包装 | [transport.md](./transport.md) |

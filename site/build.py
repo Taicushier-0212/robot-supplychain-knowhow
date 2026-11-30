@@ -136,6 +136,7 @@ NAV = [
         ("总览", "/knowhow/05-energy/index.html"),
         ("电芯", "/knowhow/05-energy/cell.html"),
         ("PACK / BMS", "/knowhow/05-energy/pack.html"),
+        ("锂电池运输", "/knowhow/05-energy/transport.html"),
     ]),
     ("末端", [
         ("总览", "/knowhow/06-end-effector/index.html"),
@@ -159,6 +160,7 @@ NAV = [
         ("质量", "/docs/quality.html"),
         ("成本与交期", "/docs/cost-leadtime.html"),
         ("成本模型", "/docs/cost-model.html"),
+        ("认证路线", "/docs/certification.html"),
         ("风险", "/docs/risk.html"),
         ("入库纪律", "/docs/security.html"),
     ]),

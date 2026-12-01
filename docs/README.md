@@ -6,6 +6,7 @@
 | [ops-loop.md](./ops-loop.md) | 最小闭环：SOP / 状态机 / RACI / 授权 / 异常 / 复盘 |
 | [gates.md](./gates.md) | G0–G5 与单据状态机 |
 | [process-engineering.md](./process-engineering.md) | 工艺工程：DFM/DFA/DFT、DFMEA、EVT–MP、试产与量产切换 |
+| [bom.md](./bom.md) | DBOM / EBOM / MBOM 区别，各部门谁出、谁用 |
 | [make-vs-buy.md](./make-vs-buy.md) | 自制 vs 外购、打样规则；商务 PMF 与备料节奏 |
 | [cost-leadtime.md](./cost-leadtime.md) | 成本拆分、VAVE、交期、滚动库存、DDP |
 | [cost-model.md](./cost-model.md) | 采购成本模型（should-cost）怎么建、怎么用 |

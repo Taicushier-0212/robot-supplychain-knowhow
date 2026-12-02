@@ -108,4 +108,4 @@ Fail：EBOM 有料号无版本；同料号不同版本两处用；EBOM 缺 AVL �
 - 看图估价、成本拆分：用 EBOM 行项目对应报价块，见 [采购看图与估价](../playbooks/drawing-quote.md)、[采购成本模型](./cost-model.md)。  
 - 量产工艺冻结：见 [工艺工程](./process-engineering.md)。  
 - 认证：型号与版本要和认证报告一致，见 [认证路线](./certification.md)。  
-- 职位分工：见 [职位](./roles.md) 与 [RACI](./raci.md)。
+- 职位分工：见 [职位](./roles.md) 与 [RACI](./raci.md)。计划按 MPS 拆料时，有 MBOM 用 MBOM；只有 EBOM 时辅料单独标还没进表，见 [MPS 和 MRP](./roles.md#mps-和-mrp)。

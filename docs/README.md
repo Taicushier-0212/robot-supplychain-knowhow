@@ -14,5 +14,5 @@
 | [quality.md](./quality.md) | Pass / Conditional / Fail · L1–L3 |
 | [risk.md](./risk.md) | 独家料、跳票、危货 |
 | [raci.md](./raci.md) | 跨部门谁拍板、空缺谁代签 |
-| [roles.md](./roles.md) | 供应链各职位做什么 |
+| [roles.md](./roles.md) | 供应链各职位做什么；PMC 里的 PM/MC，以及 MPS/MRP |
 | [security.md](./security.md) | 什么能入库、什么不能 |

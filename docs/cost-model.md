@@ -67,7 +67,7 @@
 + 钢网摊销 + SPI/AOI/X-Ray/ICT/FT/下线（约定项）+ 三防
 ```
 
-敏感开关：BGA 是否 X-Ray 全检、是否双面、长周期芯片现货溢价。见 [PCB](../knowhow/03-electronics/pcb.md)。
+敏感开关：BGA 是否 X-Ray 全检、是否双面、长周期芯片现货溢价。裸板是 PCB，加上器件和贴装才是 PCBA，见 [PCB](../knowhow/03-electronics/pcb.md)。
 
 ### 目录件 / COTS（轴承、紧固件）
 

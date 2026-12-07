@@ -27,6 +27,7 @@ outline: deep
   <a class="sc-card" href="/knowhow/05-energy/index.html"><span>05</span><strong>能源</strong><p>电芯到 PACK / BMS。</p></a>
   <a class="sc-card" href="/knowhow/06-end-effector/index.html"><span>06</span><strong>末端</strong><p>灵巧手和作业接口。</p></a>
   <a class="sc-card" href="/knowhow/07-standard-parts/index.html"><span>07</span><strong>标准件</strong><p>轴承、紧固件。</p></a>
+  <a class="sc-card" href="/knowhow/08-design/index.html"><span>08</span><strong>外观与结构设计</strong><p>成形、材料表面、分缝、运动构型。</p></a>
 </div>
 
 ## 放行门

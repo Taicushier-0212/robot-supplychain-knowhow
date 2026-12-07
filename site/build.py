@@ -148,6 +148,13 @@ NAV = [
         ("轴承", "/knowhow/07-standard-parts/bearings.html"),
         ("紧固件", "/knowhow/07-standard-parts/fasteners.html"),
     ]),
+    ("外观与结构设计", [
+        ("总览", "/knowhow/08-design/index.html"),
+        ("成形工艺", "/knowhow/08-design/forming.html"),
+        ("材料与表面", "/knowhow/08-design/materials-surface.html"),
+        ("结构与模块化", "/knowhow/08-design/structure-modular.html"),
+        ("运动构型", "/knowhow/08-design/motion.html"),
+    ]),
     ("流程", [
         ("总览", "/docs/index.html"),
         ("铁律", "/docs/principles.html"),

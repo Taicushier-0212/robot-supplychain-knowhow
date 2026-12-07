@@ -36,6 +36,7 @@
 | 05 | [能源](./knowhow/05-energy/README.md) | 电芯、PACK、BMS |
 | 06 | [末端](./knowhow/06-end-effector/README.md) | 灵巧手、作业接口 |
 | 07 | [标准件](./knowhow/07-standard-parts/README.md) | 轴承、紧固件 |
+| 08 | [外观与结构设计](./knowhow/08-design/README.md) | 成形工艺、材料表面、模块化与分缝、运动构型的设计口径 |
 
 分类是 **大类 → 小类 → 细分**。一页通常按同一骨架写：是什么、用在哪、选型冻什么、和谁配套、怎么验、有什么坑。
 

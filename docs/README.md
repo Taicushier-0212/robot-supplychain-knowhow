@@ -3,6 +3,7 @@
 | 文档 | 内容 |
 |---|---|
 | [principles.md](./principles.md) | 铁律与决策原则 |
+| [wukan-sanding.md](./wukan-sanding.md) | 五看三定：战略洞察与品类策略框架 |
 | [ops-loop.md](./ops-loop.md) | 最小闭环：SOP / 状态机 / RACI / 授权 / 异常 / 复盘 |
 | [gates.md](./gates.md) | G0–G5 与单据状态机 |
 | [process-engineering.md](./process-engineering.md) | 工艺工程：DFM/DFA/DFT、DFMEA、EVT–MP、试产与量产切换 |

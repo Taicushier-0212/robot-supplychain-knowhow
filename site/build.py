@@ -158,6 +158,7 @@ NAV = [
     ("流程", [
         ("总览", "/docs/index.html"),
         ("铁律", "/docs/principles.html"),
+        ("五看三定", "/docs/wukan-sanding.html"),
         ("最小闭环", "/docs/ops-loop.html"),
         ("G0–G5", "/docs/gates.html"),
         ("工艺工程", "/docs/process-engineering.html"),
